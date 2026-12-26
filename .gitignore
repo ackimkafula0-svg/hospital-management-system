@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+hospital-config.php
+config.local.php
+*.log
+*.bak
+*.zip
+*.dump
+*backup*.sql
+.vscode/
+.idea/

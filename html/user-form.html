@@ -1,0 +1,73 @@
+<div class="form-card">
+
+    <h2>Register New Staff Member</h2>
+
+    <form action="create-user.php" method="POST">
+
+        <input type="hidden"
+               name="csrf_token"
+               value="{{CSRF_TOKEN}}">
+
+        <div class="form-group">
+
+            <label for="full_name">Full Name</label>
+
+            <input type="text"
+                   id="full_name"
+                   name="full_name"
+                   maxlength="100"
+                   required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="username">Username</label>
+
+            <input type="text"
+                   id="username"
+                   name="username"
+                   maxlength="50"
+                   required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="new_password">Password</label>
+
+            <input type="password"
+                   id="new_password"
+                   name="password"
+                   minlength="12"
+                   maxlength="72"
+                   autocomplete="new-password"
+                   required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="role">Staff Role</label>
+
+            <select id="role" name="role" required>
+
+                <option value="">Select a role</option>
+
+                <option value="admin">Administrator</option>
+
+                <option value="receptionist">Receptionist</option>
+
+                <option value="doctor">Doctor</option>
+
+            </select>
+
+        </div>
+
+        <button type="submit" class="login-btn">
+            Register Staff Member
+        </button>
+
+    </form>
+
+</div>

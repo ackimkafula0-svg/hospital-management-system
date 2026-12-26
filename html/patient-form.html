@@ -1,0 +1,36 @@
+<section class="form-card">
+    <h2>{{TITLE}}</h2>
+    <form action="patients.php" method="POST">
+        <input type="hidden" name="csrf_token" value="{{CSRF}}">
+        <input type="hidden" name="id" value="{{ID}}">
+        <div class="form-group">
+            <label for="full_name">Full name</label>
+            <input id="full_name" name="full_name" value="{{NAME}}" maxlength="100" required>
+        </div>
+        <div class="hms-form-grid">
+            <div class="form-group">
+                <label for="date_of_birth">Date of birth</label>
+                <input id="date_of_birth" name="date_of_birth" type="date" value="{{DOB}}" max="{{TODAY}}" required>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select gender</option>
+                    <option value="Male" {{MALE}}>Male</option>
+                    <option value="Female" {{FEMALE}}>Female</option>
+                    <option value="Other" {{OTHER}}>Other</option>
+                </select>
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" value="{{PHONE}}" maxlength="20">
+        </div>
+        <div class="form-group">
+            <label for="address">Address</label>
+            <input id="address" name="address" value="{{ADDRESS}}" maxlength="255">
+        </div>
+        <button type="submit" class="login-btn">Save patient</button>
+        <a class="cancel-btn" href="patients.php">Cancel</a>
+    </form>
+</section>

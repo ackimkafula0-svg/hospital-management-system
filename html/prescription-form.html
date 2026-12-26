@@ -1,0 +1,34 @@
+<section class="form-card">
+    <h2>Record prescription</h2>
+    <p class="hms-note">Classroom demonstration only. Enter fictional records, not real treatment advice.</p>
+    <form action="prescriptions.php" method="POST">
+        <input type="hidden" name="csrf_token" value="{{CSRF}}">
+        <div class="form-group">
+            <label for="appointment_id">Completed appointment</label>
+            <select id="appointment_id" name="appointment_id" required>{{APPOINTMENTS}}</select>
+        </div>
+        <div class="form-group">
+            <label for="medicine_name">Medicine name</label>
+            <input id="medicine_name" name="medicine_name" maxlength="150" required>
+        </div>
+        <div class="form-group">
+            <label for="dosage">Dosage</label>
+            <input id="dosage" name="dosage" maxlength="100" required>
+        </div>
+        <div class="hms-form-grid">
+            <div class="form-group">
+                <label for="frequency">Frequency</label>
+                <input id="frequency" name="frequency" maxlength="100" required>
+            </div>
+            <div class="form-group">
+                <label for="duration">Duration</label>
+                <input id="duration" name="duration" maxlength="100" required>
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="instructions">Instructions</label>
+            <textarea id="instructions" name="instructions" maxlength="4000" rows="4"></textarea>
+        </div>
+        <button class="login-btn" type="submit">Save prescription</button>
+    </form>
+</section>

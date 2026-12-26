@@ -1,0 +1,25 @@
+<section class="form-card">
+    <h2>{{TITLE}}</h2>
+    <form action="doctors.php" method="POST">
+        <input type="hidden" name="csrf_token" value="{{CSRF}}">
+        <input type="hidden" name="action" value="save">
+        <input type="hidden" name="id" value="{{ID}}">
+        <div class="form-group">
+            <label for="user_id">Doctor staff account</label>
+            <select id="user_id" name="user_id" required {{DISABLED}}>
+                {{OPTIONS}}
+            </select>
+            {{HINT}}
+        </div>
+        <div class="form-group">
+            <label for="specialization">Specialisation</label>
+            <input id="specialization" name="specialization" maxlength="100" value="{{SPECIALIZATION}}" required>
+        </div>
+        <div class="form-group">
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" name="phone" maxlength="20" value="{{PHONE}}">
+        </div>
+        <button type="submit" class="login-btn">Save doctor profile</button>
+        <a class="cancel-btn" href="doctors.php">Cancel</a>
+    </form>
+</section>

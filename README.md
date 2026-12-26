@@ -118,4 +118,3 @@ Interests: Cybersecurity, Networking, Software Development
 and Data Analytics.
 
 ### Code • Create • Conquer 👑
-EOF

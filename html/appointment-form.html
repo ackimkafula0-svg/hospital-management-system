@@ -1,0 +1,26 @@
+<section class="form-card">
+    <h2>Book an appointment</h2>
+    <form action="appointments.php" method="POST">
+        <input type="hidden" name="csrf_token" value="{{CSRF}}">
+        <input type="hidden" name="action" value="book">
+        <div class="form-group">
+            <label for="patient_id">Patient</label>
+            <select id="patient_id" name="patient_id" required>{{PATIENTS}}</select>
+        </div>
+        <div class="form-group">
+            <label for="doctor_id">Doctor</label>
+            <select id="doctor_id" name="doctor_id" required>{{DOCTORS}}</select>
+        </div>
+        <div class="hms-form-grid">
+            <div class="form-group">
+                <label for="appointment_date">Date</label>
+                <input id="appointment_date" name="appointment_date" type="date" min="{{TODAY}}" required>
+            </div>
+            <div class="form-group">
+                <label for="appointment_time">Time</label>
+                <input id="appointment_time" name="appointment_time" type="time" required>
+            </div>
+        </div>
+        <button type="submit" class="login-btn">Book appointment</button>
+    </form>
+</section>

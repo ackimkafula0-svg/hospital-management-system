@@ -1,0 +1,374 @@
+/* Reset default browser spacing */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef4f8;
+    color: #1e293b;
+}
+
+/* Center the login card */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Login card */
+
+.login-card {
+    background-color: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Hospital logo */
+
+.logo {
+    background-color: #0f766e;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    font-size: 45px;
+    text-align: center;
+    line-height: 60px;
+    margin: 0 auto 20px;
+}
+
+/* Heading */
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* Form groups */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Input fields */
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    outline: 2px solid #0f766e;
+}
+
+/* Show password option */
+
+.password-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Login button */
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #115e59;
+}
+
+/* Footer */
+
+.footer-text {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 25px;
+}
+
+/* Dashboard header */
+
+.dashboard-header {
+    background-color: #0f766e;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Dashboard content */
+
+.dashboard-content {
+    padding: 30px;
+}
+
+.dashboard-content h1 {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+/* Welcome card */
+
+.welcome-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.welcome-card h2 {
+    margin-bottom: 15px;
+}
+
+/* Logout button */
+
+.logout-btn {
+    background-color: #dc2626;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #b91c1c;
+}
+/* Navigation button */
+
+.nav-btn {
+    background-color: white;
+    color: #0f766e;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-btn:hover {
+    background-color: #e2e8f0;
+}
+
+/* Table container */
+
+.table-container {
+    background-color: white;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Data table */
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Table headings */
+
+.data-table th {
+    background-color: #0f766e;
+    color: white;
+    padding: 15px;
+}
+
+/* Table cells */
+
+.data-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Alternate row colours */
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Row hover effect */
+
+.data-table tbody tr:hover {
+    background-color: #eef4f8;
+}
+
+/* Active account */
+
+.status-active {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Inactive account */
+
+.status-inactive {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+/* Staff registration form */
+
+.form-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    max-width: 600px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-card h2 {
+    margin-bottom: 25px;
+}
+
+/* Dropdown menus */
+
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 15px;
+    color: #1e293b;
+}
+
+.form-group select:focus {
+    outline: 2px solid #0f766e;
+}
+
+/* Success message */
+
+.success-message {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+    border-left: 4px solid #16a34a;
+}
+/* Edit button */
+
+.edit-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.edit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Cancel button */
+
+.cancel-btn {
+    display: block;
+    text-align: center;
+    background-color: #64748b;
+    color: white;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.cancel-btn:hover {
+    background-color: #475569;
+}
+/* Account management actions */
+
+.action-buttons {
+    white-space: nowrap;
+}
+
+.toggle-form {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+.activate-btn,
+.deactivate-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.activate-btn {
+    background-color: #16a34a;
+}
+
+.activate-btn:hover {
+    background-color: #15803d;
+}
+
+.deactivate-btn {
+    background-color: #dc2626;
+}
+
+.deactivate-btn:hover {
+    background-color: #b91c1c;
+}
